@@ -11,7 +11,7 @@
 %global __requires_exclude ^typelib\\(MatePanelApplet\\).*
 
 Name:           %{oname}
-Version:        3.4.4
+Version:        3.4.5
 Release:        1
 Summary:        Common files for XApp desktop apps
 Group:          Development/Other
